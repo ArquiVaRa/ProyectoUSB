@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1796545643 source:c:\users\landa\documents\trabajos c++\usb\main.cpp
+	<iostream>
+	<windows.h>
+	<time.h>
+	<string>
+
